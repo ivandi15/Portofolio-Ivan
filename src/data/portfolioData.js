@@ -114,7 +114,7 @@ export const projects = [
     title: "Internship Pengembangan Web untuk KRS Jawa III",
     category: "Web App",
     description: "Saya ikut serta dalam proses pengembangan aplikasi web KRS (Klinik Rumah Swadaya) untuk BP3KP Jawa III Yogyakarta, berkontribusi pada desain, struktur, dan fungsionalitasnya.",
-    tech: ["React", "Tailwind", "Recharts"],
+    tech: ["Laravel", "Tailwind", "MySQL", "PHP", "JavaScript"],
     images: [
       assetUrl("projects/krsjawa3.jpg"),
     ],
@@ -126,7 +126,7 @@ export const projects = [
     title: "Membangun Tampilan Web Restoran Statis",
     category: "Web App",
     description: "Project pribadi website statis dengan HTML, CSS, dan JavaScript.",
-    tech: ["React", "Laravel", "Tailwind"],
+    tech: ["HTML", "CSS", "JavaScript", "GitHub"],
     images: [
       assetUrl("projects/resto.jpg"),
       assetUrl("projects/resto.2.jpg"),
@@ -138,9 +138,9 @@ export const projects = [
   {
     id: 3,
     title: "Membuat Website Sistem Informasi Wisata Merapi",
-    category: "App Mobile",
+    category: "Web App",
     description: "Project pribadi website statis menggunakan HTML, Bootstrap 5, JavaScript (Service Worker), dan JSON Manifest.",
-    tech: ["HTML", "Tailwind CSS", "React"],
+    tech: ["HTML", "JavaScript", "Bootstrap CSS", "Service Worker", "JSON Manifest"],
     images: [
       assetUrl("projects/Wisata-Merapi.jpg"),
       assetUrl("projects/Wisata-Merapi-2.jpg"),
@@ -153,7 +153,7 @@ export const projects = [
     title: "Membuat Aplikasi Mobile Menggunakan Flutter",
     category: "App Mobile",
     description: "Project pribadi aplikasi mobile menggunakan framework Flutter deangan mengambil API dari BMKG.",
-    tech: ["HTML", "Tailwind CSS", "React"],
+    tech: ["Fluter", "Dart", "API"],
     images: [
       assetUrl("projects/Projek-Flutter1.jpg"),
       assetUrl("projects/Projek-Flutter2.jpeg"),
@@ -164,9 +164,9 @@ export const projects = [
   {
     id: 5,
     title: "Membuat Website Pemantauan Produksi Kayu KWaS",
-    category: "App Mobile",
+    category: "Web App",
     description: "Project magang agustus 2025 - januari 2026 membuat website pemantauan produksi kayu menggunakan framework Laravel dan untuk tampilan menggunakan Tailwind CSS.",
-    tech: ["HTML", "Tailwind CSS", "React"],
+    tech: ["Laravel", "Tailwind CSS", "JavaScript", "MySQL", "PHP"],
     images: [
       assetUrl("projects/projek_Kwas/ppic1.jpg"),
       assetUrl("projects/projek_Kwas/gambar1.jpg"),
@@ -185,7 +185,7 @@ export const projects = [
     title: "Membuat Website Toko Elektronik",
     category: "App Mobile",
     description: "Project pribadi membuat website Toko Elektronik menggunakan framework CodeIgniter 4 (CI4) dan Boostrap.",
-    tech: ["HTML", "Tailwind CSS", "React"],
+    tech: ["CI4", "Tailwind CSS", "JAvascript", "MySQL", "PHP"],
     images: [
       assetUrl("projects/projek_CI4/gambar1.jpg"),
       assetUrl("projects/projek_CI4/gambar2.1.jpg"),
