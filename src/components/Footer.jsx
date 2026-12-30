@@ -23,13 +23,13 @@ export default function Footer({ darkMode, bgCard, textMuted }) {
           </div>
 
           <div className="flex items-center space-x-4">
-            <a href="#" aria-label="GitHub" className={`p-3 rounded-xl border transition-all hover:text-indigo-500 hover:border-indigo-500/50 ${bgCard}`}>
+            <a href="https://github.com/ivandi15" aria-label="GitHub" className={`p-3 rounded-xl border transition-all hover:text-indigo-500 hover:border-indigo-500/50 ${bgCard}`}>
               <Github className="w-5 h-5" />
             </a>
-            <a href="#" aria-label="LinkedIn" className={`p-3 rounded-xl border transition-all hover:text-indigo-500 hover:border-indigo-500/50 ${bgCard}`}>
+            <a href="https://www.linkedin.com/in/ivandi-saputro-987b6624a?trk=contact-info" aria-label="LinkedIn" className={`p-3 rounded-xl border transition-all hover:text-indigo-500 hover:border-indigo-500/50 ${bgCard}`}>
               <Linkedin className="w-5 h-5" />
             </a>
-            <a href="#" aria-label="Instagram" className={`p-3 rounded-xl border transition-all hover:text-indigo-500 hover:border-indigo-500/50 ${bgCard}`}>
+            <a href="https://www.instagram.com/masvannaja_16?igsh=b2FobmdtcDFtcXAw" aria-label="Instagram" className={`p-3 rounded-xl border transition-all hover:text-indigo-500 hover:border-indigo-500/50 ${bgCard}`}>
               <Instagram className="w-5 h-5" />
             </a>
             <a href={`mailto:${profileData.email}`} aria-label="Email" className={`p-3 rounded-xl border transition-all hover:text-indigo-500 hover:border-indigo-500/50 ${bgCard}`}>
