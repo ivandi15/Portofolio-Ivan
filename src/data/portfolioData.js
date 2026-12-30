@@ -7,7 +7,6 @@ export const profileData = {
   role: [
     "Front-End Developer",
     "Back-End Developer",
-    "Fullstack Developer",
     "Resposive Web Designer",
     "Database Administrator",
     "Data Scientist",
