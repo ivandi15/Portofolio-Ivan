@@ -45,7 +45,7 @@ export default function Certificates({ darkMode, bgCard, textMuted }) {
                   </span>
                 </div>
 
-                {cert.file ? (
+                {/* {cert.file ? (
                   <a
                     href={cert.file}
                     target="_blank"
@@ -70,7 +70,7 @@ export default function Certificates({ darkMode, bgCard, textMuted }) {
                     <FileText className="w-4 h-4" />
                     <span>Detail Sertifikat</span>
                   </button>
-                )}
+                )} */}
               </div>
             </div>
           ))}
