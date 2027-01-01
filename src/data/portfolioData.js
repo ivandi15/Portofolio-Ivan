@@ -97,14 +97,14 @@ export const experiences = [
     company: "CV Karya Wahana Sentosa",
     period: "Agustus 2025 - Januari 2026",
     location: "Sleman, Yogyakarta, Indonesia",
-    description: "Mengembangkan antarmuka web modern dan responsif menggunakan React JS, TypeScript, dan Tailwind CSS. Meningkatkan performa rendering aplikasi hingga 35%.",
+    description: "Merancang arsitektur halaman dan mengembangkan antarmuka front-end responsif untuk sistem informasi produksi kayu.",
   },
   {
     role: "Frontend Developer & Database Administrator",
     company: "Pekerjaan Umum dan Perumahan Rakyat (PUPR) Jawa III",
     period: "Oktober 2024 - Februari 2025",
     location: "Bantul, Yogyakarta, Indonesia",
-    description: "Merancang wireframe, prototype interaktif di Figma, dan mengimplementasikan landing page untuk lebih dari 10 klien UMKM dan startup lokal.",
+    description: "Merancang basis data MySQL (relasi & UUID), mengelola skema/seeder serta impor JSON via Laravel, dan membangun UI responsif (HTML, Tailwind CSS, JavaScript).",
   },
 ];
 
@@ -183,7 +183,7 @@ export const projects = [
   {
     id: 6,
     title: "Membuat Website Toko Elektronik",
-    category: "App Mobile",
+    category: "Web App",
     description: "Project pribadi membuat website Toko Elektronik menggunakan framework CodeIgniter 4 (CI4) dan Boostrap.",
     tech: ["CI4", "Tailwind CSS", "JAvascript", "MySQL", "PHP"],
     images: [

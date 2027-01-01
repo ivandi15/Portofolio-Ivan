@@ -78,7 +78,7 @@ export default function About({ darkMode, bgCard, textMuted }) {
                 <span>Tentang Saya</span>
               </div>
               <h2 className="text-3xl sm:text-4xl font-bold mb-4">{profileData.name}</h2>
-              <p className={`text-base leading-relaxed mb-6 ${textMuted}`}>{profileData.bio}</p>
+              <p className={`text-base text-justify leading-relaxed mb-6 ${textMuted}`}>{profileData.bio}</p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {[
